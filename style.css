@@ -1,0 +1,27 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.cabecalho{
+    text-align: center;
+}
+.container{
+   display: flex;
+    width: 500px;
+    height: 400px;
+    justify-content: center;
+    margin: auto;
+    border: solid black;
+    border-radius: 15px;
+}
+.texto{
+    padding: 5px;
+
+}
+.foto img{
+    padding: 5px;
+    width: 100px;
+    height: 100px;
+    border-radius: 10px;
+}
